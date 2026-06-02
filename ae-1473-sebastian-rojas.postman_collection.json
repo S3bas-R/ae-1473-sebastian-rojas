@@ -1,0 +1,174 @@
+{
+  "info": {
+    "_postman_id": "8aa1d8fd-f329-47ab-823e-09bce3eff711",
+    "name": "ae-1473-sebastian-rojas",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54630871",
+    "_collection_link": "https://go.postman.co/collection/54630871-8aa1d8fd-f329-47ab-823e-09bce3eff711?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Lista",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Nissan Skyline",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"  nissan skyline gt r la leyenda japonesa  \",\r\n  \"author\": \"brian long\",\r\n  \"priceUsd\": 38.0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8785/api/books",
+          "host": [
+            "localhost"
+          ],
+          "port": "8785",
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Toyota Supra",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"  honda los coches que cambiaron el mundo  \",\r\n  \"author\": \"leo marriott\",\r\n  \"priceUsd\": 27.0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8785/api/books",
+          "host": [
+            "localhost"
+          ],
+          "port": "8785",
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Honda",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"  honda los coches que cambiaron el mundo  \",\r\n  \"author\": \"leo marriott\",\r\n  \"priceUsd\": 27.0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8785/api/books",
+          "host": [
+            "localhost"
+          ],
+          "port": "8785",
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Motor Japones",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"  preparacion de motores japoneses de alto rendimiento  \",\r\n  \"author\": \"a graham bell\",\r\n  \"priceUsd\": 42.0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8785/api/books",
+          "host": [
+            "localhost"
+          ],
+          "port": "8785",
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "JDM",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"  jdm la historia de la cultura automovilistica japonesa  \",\r\n  \"author\": \"mark riccioni\",\r\n  \"priceUsd\": 35.0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8785/api/books",
+          "host": [
+            "localhost"
+          ],
+          "port": "8785",
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
